@@ -10,15 +10,15 @@ Status key: [x] reviewed or implemented on this research branch; [ ] pending val
 - [ ] Verify scanner and financial-sentiment-intelligence licences before reusing source code; verify model, news, broker and exchange-data terms.
 
 ## Feature engineering
-- [ ] Add technical context: ATR, RSI, ADX, 5/20/50-session trend, realised volatility, relative volume, intraday range and distance from highs/lows.
-- [ ] Add opening-range high/low breakout features, gated by when the full range becomes observable.
+- [x] Add technical context module: ATR, RSI, ADX, 5/20/50-session trend, realised volatility, relative volume, intraday range and distance from highs/lows (unit tests still require full CI).
+- [x] Add opening-range high/low breakout features, gated by when the full range becomes observable (unit tests still require full CI).
 - [ ] Add ATR-normalised stop distance and gap/exhaustion context.
 - [ ] Add liquidity filters: traded value, spread, free float, impact-cost proxy, price bands, ASM/GSM, F&O ban and circuit limits.
-- [ ] Add source-type credibility weights and store provenance with every score.
+- [x] Add source-type credibility weights and provenance fields to aggregation helper (SQLite persistence remains pending).
 - [ ] Build reviewed/versioned calibration anchors; human approval required before use.
 - [ ] Persist article/event × ISIN/company processed-pair keys in SQLite across runs.
-- [ ] Add explicit direct issuer mentions versus inferred sector/macro propagation, with propagated confidence capped.
-- [ ] Add rolling company and sector sentiment: recent 6h vs preceding 18h baseline, spikes and reversals.
+- [x] Add explicit direct issuer mentions versus inferred sector/macro propagation, with propagated confidence capped.
+- [x] Add rolling company sentiment: recent 6h vs preceding 18h baseline, spikes and reversals (sector-level aggregation remains pending).
 - [ ] Add optional FinBERT adapter with full positive/neutral/negative probabilities, confidence margin and model version.
 - [ ] Add LLM-vs-FinBERT disagreement score and human review queue.
 - [ ] Build labelled Indian financial headlines and Regulation 30 benchmark set.
