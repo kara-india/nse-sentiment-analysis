@@ -1,0 +1,10 @@
+bse>=3.3.4
+nse[http2]>=5.1.3
+httpx>=0.27
+pypdf>=4.2
+pydantic>=2.7
+openai>=1.30
+google-genai>=1.0
+pandas>=2.2
+pytest>=8.0
+scikit-learn>=1.4
